@@ -1,65 +1,34 @@
-# Générateur de Texte
+# Text Generator
 
-## Description
+Ce projet contient des notebooks pour expérimenter la génération de texte avec des chaînes de Markov et NLTK.
 
-Un projet Python pour générer du texte automatiquement à partir de différentes sources et modèles.
+## Contenu du projet
 
-## Caractéristiques
+- `article1.txt`, `article2.txt`, `article3.txt` : fichiers de textes sources utilisés comme corpus.
+- `data.txt` : fichier de données additionnelles pour les tests ou la préparation de corpus.
+- `Markov_NLTK.ipynb` : notebook principal utilisant NLTK pour créer un générateur de texte.
+- `Markov_ordre1.ipynb` : génération de texte avec une chaîne de Markov d'ordre 1.
+- `Markov_ordre2.ipynb` : génération de texte avec une chaîne de Markov d'ordre 2.
+- `Markov_ordre3_condition.ipynb` : génération de texte avec une chaîne de Markov d'ordre 3 basée sur des conditions.
+- `Markov_ordre3.ipynb` : génération de texte avec une chaîne de Markov d'ordre 3.
 
-- Génération de texte basée sur des modèles prétraînés
-- Support de plusieurs langues
-- Interface simple et intuitive
-- Personnalisation des paramètres de génération
+## Objectif
 
-## Prérequis
-
-- Python 3.7 ou supérieur
-- pip (gestionnaire de paquets Python)
-
-## Installation
-
-1. Clonez le dépôt :
-```bash
-git clone https://github.com/Manos2605/text_generator.git
-cd text_generator
-```
-
-2. Installez les dépendances :
-```bash
-pip install -r requirements.txt
-```
+L'objectif est de comprendre et comparer différentes variantes de chaînes de Markov pour la génération de texte. Chaque notebook illustre une approche différente pour construire les états et produire du texte à partir d'un corpus.
 
 ## Utilisation
 
-```python
-from text_generator import TextGenerator
+1. Ouvrir un notebook (`.ipynb`) dans Jupyter Notebook ou JupyterLab.
+2. Exécuter les cellules dans l'ordre pour charger les données, construire le modèle et générer du texte.
+3. Modifier les paramètres de génération ou le corpus pour expérimenter.
 
-# Créer une instance du générateur
-generator = TextGenerator()
+## Suggestions d'amélioration
 
-# Générer du texte
-text = generator.generate(prompt="Bonjour", max_length=100)
-print(text)
-```
-
-## Contribution
-
-Les contributions sont les bienvenues ! Pour contribuer :
-
-1. Forkez le dépôt
-2. Créez une branche pour votre fonctionnalité (`git checkout -b feature/AmazingFeature`)
-3. Committez vos changements (`git commit -m 'Add some AmazingFeature'`)
-4. Poussez vers la branche (`git push origin feature/AmazingFeature`)
-5. Ouvrez une Pull Request
+- Ajouter des fonctions de prétraitement du texte (normalisation, suppression de la ponctuation, tokenisation).
+- Tester des ordres plus élevés de chaînes de Markov.
+- Ajouter une interface graphique simple ou un script Python exécutable.
+- Comparer la qualité du texte généré selon le corpus utilisé.
 
 ## Licence
 
-Ce projet est sous licence MIT. Consultez le fichier LICENSE pour plus de détails.
-
-## Auteur
-
-**Manos2605**
-
-## Support
-
-Pour toute question ou problème, veuillez ouvrir une issue sur le dépôt.
+Aucune licence spécifiée.
